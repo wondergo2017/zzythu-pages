@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://wondergo2017.github.io/sitemap.xml
+Sitemap: https://zzythu.com/sitemap.xml
